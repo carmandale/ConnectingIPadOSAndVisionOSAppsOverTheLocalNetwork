@@ -1,0 +1,552 @@
+{
+  "03051398-CB90-42D2-9032-6EEA7918E948" : {
+    "objectMetadataList" : [
+      [
+        "03051398-CB90-42D2-9032-6EEA7918E948",
+        "Root",
+        "body1",
+        "rig_grp"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "03051398-CB90-42D2-9032-6EEA7918E948",
+        "Root"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      }
+    ]
+  },
+  "0A63C026-364B-4911-B2B8-6C9A99740F7E" : {
+    "objectMetadataList" : [
+      [
+        "0A63C026-364B-4911-B2B8-6C9A99740F7E",
+        "Root"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "0A63C026-364B-4911-B2B8-6C9A99740F7E",
+        "Root",
+        "head1"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      }
+    ]
+  },
+  "0A9B4653-B11E-4D6A-850E-C6FCB621626C" : {
+    "objectMetadataList" : [
+      [
+        "0A9B4653-B11E-4D6A-850E-C6FCB621626C",
+        "Root"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      }
+    ]
+  },
+  "33266CB9-2928-4FB8-ADDC-B0CB25E62F2C" : {
+    "objectMetadataList" : [
+      [
+        "33266CB9-2928-4FB8-ADDC-B0CB25E62F2C",
+        "Root",
+        "F",
+        "M_Face"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "33266CB9-2928-4FB8-ADDC-B0CB25E62F2C",
+        "Root"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "33266CB9-2928-4FB8-ADDC-B0CB25E62F2C",
+        "Root",
+        "F"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      }
+    ]
+  },
+  "65F6F990-A780-4474-B78B-572E0E4E273D" : {
+    "objectMetadataList" : [
+      [
+        "65F6F990-A780-4474-B78B-572E0E4E273D",
+        "Root"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      }
+    ]
+  },
+  "66168B71-AB05-424E-8B6C-D33D6E61B08F" : {
+    "objectMetadataList" : [
+      [
+        "66168B71-AB05-424E-8B6C-D33D6E61B08F",
+        "Root"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      }
+    ]
+  },
+  "7DBEBA42-4861-415F-9899-26329182B5D4" : {
+    "objectMetadataList" : [
+      [
+        "7DBEBA42-4861-415F-9899-26329182B5D4",
+        "robot",
+        "body2",
+        "body2",
+        "geo_grp"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "7DBEBA42-4861-415F-9899-26329182B5D4",
+        "robot",
+        "body2",
+        "body2",
+        "geo_grp",
+        "body2_grp"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "7DBEBA42-4861-415F-9899-26329182B5D4",
+        "robot",
+        "body2",
+        "body2",
+        "rig_grp",
+        "root"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "7DBEBA42-4861-415F-9899-26329182B5D4",
+        "robot",
+        "body2",
+        "body2"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "7DBEBA42-4861-415F-9899-26329182B5D4",
+        "robot",
+        "head2"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "7DBEBA42-4861-415F-9899-26329182B5D4",
+        "robot"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "7DBEBA42-4861-415F-9899-26329182B5D4",
+        "robot",
+        "body2",
+        "body2",
+        "geo_grp",
+        "body2_grp",
+        "light_grp"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "7DBEBA42-4861-415F-9899-26329182B5D4",
+        "robot",
+        "body2",
+        "body2",
+        "geo_grp",
+        "body2_grp",
+        "body_grp",
+        "base"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "7DBEBA42-4861-415F-9899-26329182B5D4",
+        "robot",
+        "body2",
+        "body2",
+        "rig_grp"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "7DBEBA42-4861-415F-9899-26329182B5D4",
+        "robot",
+        "body2"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "7DBEBA42-4861-415F-9899-26329182B5D4",
+        "robot",
+        "body2",
+        "body2",
+        "geo_grp",
+        "body2_grp",
+        "light_grp",
+        "rims"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "7DBEBA42-4861-415F-9899-26329182B5D4",
+        "robot",
+        "body2",
+        "body2",
+        "mtl"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "7DBEBA42-4861-415F-9899-26329182B5D4",
+        "robot",
+        "body2",
+        "body2",
+        "geo_grp",
+        "body2_grp",
+        "body_grp"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      }
+    ]
+  },
+  "957773A5-023E-4986-A4F1-39064174C85B" : {
+    "objectMetadataList" : [
+      [
+        "957773A5-023E-4986-A4F1-39064174C85B",
+        "Root"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      }
+    ]
+  },
+  "A21F5FD4-F60E-4DA2-87D4-FDFC66DCEB69" : {
+    "objectMetadataList" : [
+      [
+        "A21F5FD4-F60E-4DA2-87D4-FDFC66DCEB69",
+        "Root"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      }
+    ]
+  },
+  "A4395B42-C4EC-45AA-9B03-FDC6BA227C06" : {
+    "objectMetadataList" : [
+
+    ]
+  },
+  "AD755736-FDCE-4CF8-93BF-DEB0BC5970AB" : {
+    "objectMetadataList" : [
+      [
+        "AD755736-FDCE-4CF8-93BF-DEB0BC5970AB",
+        "Root"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "AD755736-FDCE-4CF8-93BF-DEB0BC5970AB",
+        "Root",
+        "body2",
+        "rig_grp",
+        "root"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "AD755736-FDCE-4CF8-93BF-DEB0BC5970AB",
+        "Root",
+        "body2"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "AD755736-FDCE-4CF8-93BF-DEB0BC5970AB",
+        "Root",
+        "body2",
+        "rig_grp"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      }
+    ]
+  },
+  "AF09ED6F-1707-48FD-8720-65B998362C09" : {
+    "objectMetadataList" : [
+      [
+        "AF09ED6F-1707-48FD-8720-65B998362C09",
+        "Root"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "AF09ED6F-1707-48FD-8720-65B998362C09",
+        "Root",
+        "Sphere_Right"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "AF09ED6F-1707-48FD-8720-65B998362C09",
+        "Root",
+        "Sphere_Left"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      }
+    ]
+  },
+  "C45B119E-6307-4F79-95D8-22EBE609A86E" : {
+    "objectMetadataList" : [
+
+    ]
+  },
+  "CB766F92-EE55-4A63-9401-E7B8C009764D" : {
+    "objectMetadataList" : [
+      [
+        "CB766F92-EE55-4A63-9401-E7B8C009764D",
+        "Root"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "CB766F92-EE55-4A63-9401-E7B8C009764D",
+        "Root",
+        "GridMaterial"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      }
+    ]
+  },
+  "D1B5824E-755B-4644-8D2D-7E6554DFAD5F" : {
+    "objectMetadataList" : [
+      [
+        "D1B5824E-755B-4644-8D2D-7E6554DFAD5F",
+        "Root"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "D1B5824E-755B-4644-8D2D-7E6554DFAD5F",
+        "Root",
+        "head1",
+        "mtl"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "D1B5824E-755B-4644-8D2D-7E6554DFAD5F",
+        "Root",
+        "head1"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "D1B5824E-755B-4644-8D2D-7E6554DFAD5F",
+        "Root",
+        "head1",
+        "light_grp"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "D1B5824E-755B-4644-8D2D-7E6554DFAD5F",
+        "Root",
+        "head1",
+        "head_grp"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      }
+    ]
+  },
+  "D560BB77-AAF3-4BDE-B7C4-989332A4688B" : {
+    "objectMetadataList" : [
+
+    ]
+  },
+  "D66134B1-3681-4A8E-AFE5-29F257229F3B" : {
+    "objectMetadataList" : [
+      [
+        "D66134B1-3681-4A8E-AFE5-29F257229F3B",
+        "Root"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "D66134B1-3681-4A8E-AFE5-29F257229F3B",
+        "Root",
+        "GridMaterial",
+        "GridMaterial"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      }
+    ]
+  },
+  "EC3E42D7-7A09-46E7-81A1-17DD179DCA2A" : {
+    "objectMetadataList" : [
+      [
+        "EC3E42D7-7A09-46E7-81A1-17DD179DCA2A",
+        "Root",
+        "body2",
+        "geo_grp",
+        "body2_grp"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "EC3E42D7-7A09-46E7-81A1-17DD179DCA2A",
+        "Root"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "EC3E42D7-7A09-46E7-81A1-17DD179DCA2A",
+        "Root",
+        "body2",
+        "geo_grp"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "EC3E42D7-7A09-46E7-81A1-17DD179DCA2A",
+        "Root",
+        "body2",
+        "rig_grp",
+        "root"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "EC3E42D7-7A09-46E7-81A1-17DD179DCA2A",
+        "Root",
+        "body2",
+        "rig_grp"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "EC3E42D7-7A09-46E7-81A1-17DD179DCA2A",
+        "Root",
+        "body2"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      }
+    ]
+  },
+  "EC518FFF-7732-4420-B810-B207976126EF" : {
+    "objectMetadataList" : [
+      [
+        "EC518FFF-7732-4420-B810-B207976126EF",
+        "pTorus1"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "EC518FFF-7732-4420-B810-B207976126EF",
+        "pTorus1",
+        "Looks"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      }
+    ]
+  }
+}

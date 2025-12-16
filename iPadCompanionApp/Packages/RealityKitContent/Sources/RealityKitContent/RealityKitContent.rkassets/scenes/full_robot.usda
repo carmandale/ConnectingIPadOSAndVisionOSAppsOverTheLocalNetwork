@@ -1,0 +1,234 @@
+#usda 1.0
+(
+    customLayerData = {
+        string creator = "Reality Composer Pro Version 2.0 (494.100.1)"
+    }
+    defaultPrim = "Root"
+    metersPerUnit = 1
+    upAxis = "Y"
+)
+
+def Xform "Root"
+{
+    reorder nameChildren = ["head1", "body2"]
+    float3 xformOp:scale = (0.5, 0.5, 0.5)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+    def "body2" (
+        active = true
+        references = @body2.usda@
+    )
+    {
+        float3 xformOp:scale = (1, 1, 1)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+        over "MI_plastic_B2"
+        {
+            color3f inputs:mat_color = (1, 1, 1) (
+                colorSpace = "lin_srgb"
+                customData = {
+                    dictionary realitykit = {
+                        float2 positionInSubgraph = (-302.3089, -317.5795)
+                        int stackingOrderInSubgraph = 1501
+                    }
+                }
+            )
+            int inputs:mat_switch (
+                customData = {
+                    dictionary realitykit = {
+                        float2 positionInSubgraph = (-557.03143, -68.94116)
+                        float2 sizeInSubgraph = (140, 53)
+                        int stackingOrderInSubgraph = 1469
+                    }
+                }
+            )
+
+            def Shader "Multiply"
+            {
+                uniform token info:id = "ND_multiply_color3"
+                color3f inputs:in1.connect = </Root/body2/MI_plastic_B2.inputs:mat_color>
+                color3f inputs:in2.connect = </Root/body2/MI_plastic_B2/BaseColor.outputs:out>
+                color3f outputs:out
+                float2 ui:nodegraph:node:pos = (-154.99945, -220.0022)
+                int ui:nodegraph:node:stackingOrder = 1501
+            }
+
+            over "lightBlue" (
+                active = false
+            )
+            {
+                string inputs:uaddressmode
+                int ui:nodegraph:node:stackingOrder = 1520
+            }
+
+            def Shader "BaseColor" (
+                references = [
+                    @body2.usda@</Root/MI_plastic_B2/lightBlue>,
+                    @../Materials/M_plastic.usda@</Root/B2/M_plastic_B2/lightBlue>
+                ]
+            )
+            {
+                uniform token info:id = "ND_image_color3"
+                asset inputs:file = @../Assets/Robot/textures/mesh/body2/T_body2_BaseColor_mesh_grey.jpg@
+                float2 inputs:texcoord
+                string inputs:uaddressmode
+                float2 ui:nodegraph:node:pos = (-337.46188, -75.32609)
+                int ui:nodegraph:node:stackingOrder = 1501
+            }
+
+            over "normal"
+            {
+                float3 inputs:default
+            }
+
+            over "MaterialXPreviewSurface"
+            {
+                color3f inputs:diffuseColor.connect = </Root/body2/MI_plastic_B2/Multiply.outputs:out>
+            }
+
+            over "orange" (
+                active = false
+            )
+            {
+                int ui:nodegraph:node:stackingOrder = 1518
+            }
+
+            over "pink" (
+                active = false
+            )
+            {
+                int ui:nodegraph:node:stackingOrder = 1518
+            }
+
+            over "green" (
+                active = false
+            )
+            {
+                int ui:nodegraph:node:stackingOrder = 1518
+            }
+
+            over "Switch" (
+                active = false
+            )
+            {
+                color3f inputs:in1
+                color3f inputs:in2
+                color3f inputs:in3
+                color3f inputs:in4
+                int ui:nodegraph:node:stackingOrder = 1469
+                string[] ui:nodegraph:realitykit:node:attributesShowingChildren = ["inputs:in4", "inputs:in2"]
+            }
+        }
+    }
+
+    def "head1" (
+        active = true
+        references = @head1.usda@
+    )
+    {
+        float3 xformOp:scale = (1, 1, 1)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+        over "MI_mesh_H1"
+        {
+            color3f inputs:mat_color = (1, 1, 1) (
+                colorSpace = "lin_srgb"
+                customData = {
+                    dictionary realitykit = {
+                        float2 positionInSubgraph = (-461.81046, -258.50555)
+                        int stackingOrderInSubgraph = 1149
+                    }
+                }
+            )
+            int inputs:mat_switch (
+                customData = {
+                    dictionary realitykit = {
+                        float2 positionInSubgraph = (-721.3282, -118.11972)
+                        int stackingOrderInSubgraph = 1151
+                    }
+                }
+            )
+
+            over "grey" (
+                active = false
+            )
+            {
+                color3f inputs:default = (1, 1, 1) (
+                    colorSpace = "lin_srgb"
+                )
+                float2 ui:nodegraph:node:pos = (-709.70215, -424.9058)
+                int ui:nodegraph:node:stackingOrder = 1153
+            }
+
+            def Shader "BaseColor" (
+                references = [
+                    @head1.usda@</Root/MI_mesh_H1/grey>,
+                    @../Materials/M_mesh.usda@</Root/H1/M_mesh_H1/grey>
+                ]
+            )
+            {
+                uniform token info:id = "ND_image_color3"
+                float2 ui:nodegraph:node:pos = (-525.7204, -559.69806)
+                int ui:nodegraph:node:stackingOrder = 1149
+            }
+
+            def Shader "Multiply"
+            {
+                uniform token info:id = "ND_multiply_color3"
+                color3f inputs:in1.connect = </Root/head1/MI_mesh_H1/BaseColor.outputs:out>
+                color3f inputs:in2.connect = </Root/head1/MI_mesh_H1.inputs:mat_color>
+                color3f outputs:out
+                float2 ui:nodegraph:node:pos = (-235.58986, -339.45544)
+                int ui:nodegraph:node:stackingOrder = 1149
+            }
+
+            over "Remap"
+            {
+                float inputs:outhigh
+            }
+
+            over "MaterialXPreviewSurface"
+            {
+                color3f inputs:diffuseColor.connect = </Root/head1/MI_mesh_H1/Multiply.outputs:out>
+            }
+
+            over "Switch" (
+                active = false
+            )
+            {
+                int ui:nodegraph:node:stackingOrder = 1125
+            }
+
+            over "yellow" (
+                active = false
+            )
+            {
+                color3f inputs:default = (1, 1, 1) (
+                    colorSpace = "lin_srgb"
+                )
+                int ui:nodegraph:node:stackingOrder = 1153
+            }
+
+            over "black" (
+                active = false
+            )
+            {
+                color3f inputs:default = (1, 1, 1) (
+                    colorSpace = "lin_srgb"
+                )
+                int ui:nodegraph:node:stackingOrder = 1153
+            }
+
+            over "orange" (
+                active = false
+            )
+            {
+                color3f inputs:default = (1, 1, 1) (
+                    colorSpace = "lin_srgb"
+                )
+                int ui:nodegraph:node:stackingOrder = 1153
+            }
+        }
+    }
+}
+
